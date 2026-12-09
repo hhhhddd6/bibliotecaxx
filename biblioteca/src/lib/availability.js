@@ -1,5 +1,5 @@
 /**
- * Simula uma requisição de rede: responde depois de alguns milissegundos.
+ * Verifica a disponibilidade de um livro.
  * @param {{available: boolean}} book
  * @returns {Promise<boolean>}
  */
