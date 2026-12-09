@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-sangue: #9b0f12;
+  --color-sangue-claro: #c01820;
+}
+
+@theme {
+  --font-sans: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-gotico: "UnifrakturCook", "Old English Text MT", serif;
+}
+
+html {
+  font-size: 112.5%;
+}
