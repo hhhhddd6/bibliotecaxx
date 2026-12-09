@@ -12,5 +12,5 @@ export const books = [
   { id: 9, title: "Sobre Verdade e Mentira", author: "Friedrich Nietzsche", genre: "Estética e ensaios", pages: 80, available: true, cover: "/capas/sobre-verdade-e-mentira.webp" },
   { id: 10, title: "Assim Falou Zaratustra", author: "Friedrich Nietzsche", genre: "Poesia e prosa", pages: 400, available: true, cover: "/capas/assim-falou-zaratustra.webp" },
   { id: 11, title: "Ditirambos de Dionísio", author: "Friedrich Nietzsche", genre: "Poesia e prosa", pages: 96, available: false, cover: "/capas/ditirambos-de-dionisio.webp" },
-  { id: 12, title: "Ecce Homo", author: "Friedrich Nietzsche", genre: "Autobiografia", pages: 144, available: true, cover: "/capas/ecce-homo.webp" },
+  { id: 12, title: "Ecce Homo", author: "Friedrich Nietzsche", genre: "", pages: 144, available: true, cover: "/capas/ecce-homo.webp" },
 ];
